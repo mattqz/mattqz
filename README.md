@@ -10,7 +10,8 @@
 
 <u>(In Learning!)</u>
 
-[![Personal Page](https://img.shields.io/badge/personal%20page-blue?style=for-the-badge&link=https%3A%2F%2Fmattqz.netlify.app%2F)](https://mattqz.netlify.app/)
+[![Personal Page](https://img.shields.io/badge/LINK%20-%20Personal%20Page%20-%20%231676ab?style=for-the-badge&logoColor=white
+)](https://mattqz.netlify.app/)
 
 ![Python Badge](https://img.shields.io/badge/python-%233776AB?style=for-the-badge&logo=python&logoColor=white) ![Django Badge](https://img.shields.io/badge/django-%23092E20?style=for-the-badge&logo=django) ![C++ Badge](https://img.shields.io/badge/cpp-%2300599C?style=for-the-badge&logo=cplusplus) ![Godot Badge](https://img.shields.io/badge/Godot%20-%20%23478CBF?style=for-the-badge&logo=Godot%20Engine&logoColor=white) ![Flutter Badge](https://img.shields.io/badge/flutter-%2302569B?style=for-the-badge&logo=flutter) ![Rust Badge](https://img.shields.io/badge/Rust%20-%20%23000000?style=for-the-badge&logo=Rust&logoColor=white)
 
